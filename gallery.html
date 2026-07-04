@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Installation Gallery | SecureVision CCTV Solutions Mumbai</title>
+    <meta name="description" content="Browse our CCTV installation portfolio across home setups, retail shops, offices, housing societies, DVR racks, and tidy wiring projects.">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <style>
+        /* Small styling for gallery transitions */
+        .gallery-item {
+            transition: transform 0.4s ease, opacity 0.4s ease;
+        }
+        .gallery-item.hidden {
+            display: none;
+            opacity: 0;
+            transform: scale(0.8);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo-link">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <circle cx="12" cy="11" r="3"/>
+                    <path d="M12 5v3"/>
+                </svg>
+                <span class="logo-text">Secure<span>Vision</span></span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">CCTV Services</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="amc.html" class="nav-link">AMC / Maintenance</a></li>
+                    <li><a href="industries.html" class="nav-link">Industries We Serve</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                    <li class="nav-cta">
+                        <a href="contact.html" class="btn btn-orange btn-sm">Get Free Site Survey</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 6h16M4 12h16m-7 6h7"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Our Project <span>Gallery</span></h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">Gallery</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Filter buttons -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="home">Home CCTV</button>
+                <button class="filter-btn" data-filter="shop">Shop Setup</button>
+                <button class="filter-btn" data-filter="office">Office Project</button>
+                <button class="filter-btn" data-filter="society">Society Camera</button>
+                <button class="filter-btn" data-filter="dvr">DVR/NVR Rack</button>
+                <button class="filter-btn" data-filter="wiring">Wiring Work</button>
+                <button class="filter-btn" data-filter="before-after">Before & After</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- ================= HOME CCTV (3 items) ================= -->
+                <!-- Item 1: Home CCTV 1 -->
+                <div class="gallery-item" data-category="home">
+                    <img src="assets/images/gallery_home_cctv.png" alt="SecureVision Home CCTV Living Room Setup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Home CCTV Setup</h4>
+                        <p>Living Room Dome Camera</p>
+                    </div>
+                </div>
+                <!-- Item 2: Home CCTV 2 -->
+                <div class="gallery-item" data-category="home">
+                    <img src="assets/images/gallery_home_2.png" alt="SecureVision Home CCTV Kitchen Setup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Home CCTV Setup</h4>
+                        <p>Kitchen Ceiling Dome Camera</p>
+                    </div>
+                </div>
+                <!-- Item 3: Home CCTV 3 -->
+                <div class="gallery-item" data-category="home">
+                    <img src="assets/images/gallery_home_3.png" alt="SecureVision Home CCTV Porch Setup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Home CCTV Setup</h4>
+                        <p>Porch Garden Surveillance</p>
+                    </div>
+                </div>
+
+                <!-- ================= SHOP SETUP (3 items) ================= -->
+                <!-- Item 4: Shop CCTV 1 -->
+                <div class="gallery-item" data-category="shop">
+                    <img src="assets/images/gallery_shop_cctv.png" alt="SecureVision Shop CCTV Billing Counter" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Shop CCTV Installation</h4>
+                        <p>Billing Counter Security</p>
+                    </div>
+                </div>
+                <!-- Item 5: Shop CCTV 2 -->
+                <div class="gallery-item" data-category="shop">
+                    <img src="assets/images/gallery_shop_2.png" alt="SecureVision Shop CCTV Supermarket" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Shop CCTV Installation</h4>
+                        <p>Supermarket Aisle Monitoring</p>
+                    </div>
+                </div>
+                <!-- Item 6: Shop CCTV 3 -->
+                <div class="gallery-item" data-category="shop">
+                    <img src="assets/images/gallery_shop_3.png" alt="SecureVision Shop CCTV Boutique" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Shop CCTV Installation</h4>
+                        <p>Boutique Entrance Protection</p>
+                    </div>
+                </div>
+
+                <!-- ================= OFFICE PROJECT (3 items) ================= -->
+                <!-- Item 7: Office CCTV 1 -->
+                <div class="gallery-item" data-category="office">
+                    <img src="assets/images/gallery_office_cctv.png" alt="SecureVision Office CCTV Corridor" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Office CCTV Project</h4>
+                        <p>Corporate Hallway Monitoring</p>
+                    </div>
+                </div>
+                <!-- Item 8: Office CCTV 2 -->
+                <div class="gallery-item" data-category="office">
+                    <img src="assets/images/gallery_office_2.png" alt="SecureVision Office CCTV Conference Room" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Office CCTV Project</h4>
+                        <p>Conference Room Coverage</p>
+                    </div>
+                </div>
+                <!-- Item 9: Office CCTV 3 -->
+                <div class="gallery-item" data-category="office">
+                    <img src="assets/images/hero_cctv.png" alt="SecureVision Office CCTV Control Room">
+                    <div class="gallery-overlay">
+                        <h4>Office CCTV Project</h4>
+                        <p>Control Room Integration</p>
+                    </div>
+                </div>
+
+                <!-- ================= SOCIETY CAMERA (3 items) ================= -->
+                <!-- Item 10: Society CCTV 1 -->
+                <div class="gallery-item" data-category="society">
+                    <img src="assets/images/gallery_society_cctv.png" alt="SecureVision Society CCTV Main Entrance" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Society Camera Setup</h4>
+                        <p>Main Entrance Security Gate</p>
+                    </div>
+                </div>
+                <!-- Item 11: Society CCTV 2 -->
+                <div class="gallery-item" data-category="society">
+                    <img src="assets/images/gallery_society_2.png" alt="SecureVision Society CCTV Parking Lot" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Society Camera Setup</h4>
+                        <p>Open Parking Lot Coverage</p>
+                    </div>
+                </div>
+                <!-- Item 12: Society CCTV 3 -->
+                <div class="gallery-item" data-category="society">
+                    <img src="assets/images/gallery_society_3.png" alt="SecureVision Society CCTV Perimeter" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Perimeter Speed Dome PTZ</h4>
+                        <p>Outer Compound Monitoring</p>
+                    </div>
+                </div>
+
+                <!-- ================= DVR/NVR RACK (3 items) ================= -->
+                <!-- Item 13: DVR/NVR Rack 1 -->
+                <div class="gallery-item" data-category="dvr">
+                    <img src="assets/images/gallery_nvr_rack.png" alt="SecureVision NVR Rack Cabinet" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>DVR/NVR Setup</h4>
+                        <p>Structured Storage Cabinet</p>
+                    </div>
+                </div>
+                <!-- Item 14: DVR/NVR Rack 2 -->
+                <div class="gallery-item" data-category="dvr">
+                    <img src="assets/images/network_nvr.png" alt="SecureVision NVR Server integration" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>DVR/NVR Setup</h4>
+                        <p>Multi-Channel NVR Setup</p>
+                    </div>
+                </div>
+                <!-- Item 15: DVR/NVR Rack 3 -->
+                <div class="gallery-item" data-category="dvr">
+                    <img src="assets/images/gallery_nvr_rack.png" alt="SecureVision NVR Rack Patch Panel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>DVR/NVR Setup</h4>
+                        <p>Server Room Server Integration</p>
+                    </div>
+                </div>
+
+                <!-- ================= WIRING WORK (3 items) ================= -->
+                <!-- Item 16: Wiring Work 1 -->
+                <div class="gallery-item" data-category="wiring">
+                    <img src="assets/images/gallery_wiring_conduit.png" alt="SecureVision Wiring Conduit installation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Wiring Work</h4>
+                        <p>Neat PVC Conduit Paths</p>
+                    </div>
+                </div>
+                <!-- Item 17: Wiring Work 2 -->
+                <div class="gallery-item" data-category="wiring">
+                    <img src="assets/images/gallery_wiring_conduit.png" alt="SecureVision Wiring Conduit wall installation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Wiring Work</h4>
+                        <p>Wall Casing & Trunking</p>
+                    </div>
+                </div>
+                <!-- Item 18: Wiring Work 3 -->
+                <div class="gallery-item" data-category="wiring">
+                    <img src="assets/images/gallery_nvr_rack.png" alt="SecureVision Wiring Rack patch management" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Wiring Work</h4>
+                        <p>Rack Cable Dressing</p>
+                    </div>
+                </div>
+
+                <!-- ================= BEFORE & AFTER (3 items) ================= -->
+                <!-- Item 19: Before & After 1 -->
+                <div class="gallery-item" data-category="before-after">
+                    <img src="assets/images/gallery_before_after.png" alt="SecureVision Messy vs Neat Wiring comparison" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Before & After</h4>
+                        <p>Residential Cable Dressing</p>
+                    </div>
+                </div>
+                <!-- Item 20: Before & After 2 -->
+                <div class="gallery-item" data-category="before-after">
+                    <img src="assets/images/gallery_before_after.png" alt="SecureVision Office Cable Dressing comparison" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Before & After</h4>
+                        <p>Office Cable Management</p>
+                    </div>
+                </div>
+                <!-- Item 21: Before & After 3 -->
+                <div class="gallery-item" data-category="before-after">
+                    <img src="assets/images/gallery_wiring_conduit.png" alt="SecureVision Clean Conduit wiring showcase" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Before & After</h4>
+                        <p>Conduit Layout Showcases</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 class="logo-text">Secure<span>Vision</span></h3>
+                    <p>SecureVision CCTV Solutions is Mumbai's premier security systems provider. We deliver high-definition video surveillance and security integrations tailored to your specific safety demands.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>Home</a></li>
+                        <li><a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>About Us</a></li>
+                        <li><a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>CCTV Services</a></li>
+                        <li><a href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>IP & Analog Cameras</a></li>
+                        <li><a href="amc.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>CCTV AMC Maintenance</a></li>
+                        <li><a href="industries.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>Industries We Serve</a></li>
+                        <li><a href="gallery.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>Installation Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+919930351802">Call: +91 9930351802</a></li>
+                        <li><a href="https://wa.me/919930351802">WhatsApp: +91 9930351802</a></li>
+                        <li><a href="mailto:securevisionmumbai@gmail.com">securevisionmumbai@gmail.com</a></li>
+                        <li><span style="color: var(--text-secondary); font-size: 0.9rem; display: block; margin-top: 0.5rem;">Mumbai, Maharashtra</span></li>
+                        <li><span style="color: var(--text-secondary); font-size: 0.9rem; display: block;">9 AM – 9 PM, Everyday</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 SecureVision CCTV Solutions. All Rights Reserved.</p>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Widget -->
+    <a href="https://wa.me/919930351802?text=Hello%20SecureVision%20CCTV%20Solutions,%20I%20am%20interested%20in%20CCTV%20installation%20and%20security%20solutions." class="whatsapp-float" target="_blank" aria-label="WhatsApp Us">
+        <div class="whatsapp-pulse"></div>
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.335 4.993L2 22l5.233-1.371a9.936 9.936 0 004.777 1.218h.005c5.505 0 9.99-4.478 9.99-9.985C22.007 6.478 17.519 2 12.012 2zm5.727 14.153c-.244.688-1.21 1.25-1.666 1.303-.456.053-.9.255-2.923-.538-2.435-.957-3.992-3.418-4.114-3.58-.122-.162-1.006-1.334-1.006-2.543 0-1.21.635-1.805.86-2.048.224-.244.488-.305.65-.305.162 0 .324.002.467.008.148.007.348-.056.545.42.198.479.678 1.657.738 1.779.06.122.101.264.02.427-.08.162-.122.264-.244.407-.122.142-.256.318-.366.427-.122.12-.25.252-.108.496.142.244.63 1.036 1.35 1.677.928.824 1.711 1.078 1.955 1.2.244.122.386.102.53-.06.142-.163.61-.711.773-.955.162-.244.325-.203.548-.122.224.08 1.423.67 1.666.792.244.122.406.183.467.285.061.102.061.59-.183 1.278z"/>
+        </svg>
+    </a>
+
+    <!-- Gallery Interaction Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    const filterValue = btn.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        const itemCategory = item.getAttribute('data-category');
+                        if (filterValue === 'all' || itemCategory === filterValue) {
+                            item.classList.remove('hidden');
+                        } else {
+                            item.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+    <!-- JavaScript File -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://securevisioncctv.vercel.app/sitemap.xml
